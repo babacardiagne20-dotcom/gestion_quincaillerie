@@ -42,4 +42,5 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     // Si quelqu'un essaie d'accéder à ce fichier directement par l'URL, on le renvoie à l'accueil
     header('Location: ../index.php');
     exit;
-}
+}  
+<?php // Traitements SQL par Maimouna Diaw ?> 

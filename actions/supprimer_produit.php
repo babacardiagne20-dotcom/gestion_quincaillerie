@@ -19,4 +19,5 @@ try {
     echo json_encode(['success' => true]);
 } catch (PDOException $e) {
     echo json_encode(['success' => false, 'error' => 'Impossible de supprimer ce produit (il est peut-être lié à un historique).']);
-}
+}  
+<?php // Traitements SQL par Maimouna Diaw ?> 

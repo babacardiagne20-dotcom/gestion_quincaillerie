@@ -59,4 +59,5 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['quantites_reelles']))
 } else {
     header('Location: ../index.php');
     exit;
-}
+}  
+<?php // Traitements SQL par Maimouna Diaw ?> 
