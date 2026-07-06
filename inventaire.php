@@ -81,4 +81,5 @@ try {
     </div>
 
 </body>
-</html>
+</html>  
+<?php // Gestion des inventaires par Yaya Diedhiou ?> 
