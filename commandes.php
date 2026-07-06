@@ -124,4 +124,5 @@ try {
     </div>
 
 </body>
-</html>
+</html>  
+<?php // Gestion des commandes par Amy Diallo ?> 
