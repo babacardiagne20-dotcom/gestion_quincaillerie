@@ -20,4 +20,5 @@ try {
     $pdo = new PDO($dsn, $user, $pass, $options); 
 } catch (\PDOException $e) {
     die("Erreur de connexion à la base de données : " . $e->getMessage());
-}
+}  
+<?php // Connexion BDD par kagal304 ?> 
