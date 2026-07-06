@@ -95,4 +95,5 @@ document.addEventListener('click', function(e) {
             .catch(error => console.error('Erreur:', error));
         }
     }
-});
+});  
+// Dynamisme JS par Khadidiatou Marry 
